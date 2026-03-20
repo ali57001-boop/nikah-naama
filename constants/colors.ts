@@ -1,0 +1,28 @@
+const Colors = {
+  primary: '#0D6B3F',
+  primaryDark: '#0A5632',
+  primaryLight: '#E8F5E9',
+  accent: '#C8A951',
+  accentLight: '#F5ECD0',
+  accentDark: '#A68A3E',
+  background: '#FAFBF9',
+  surface: '#FFFFFF',
+  surfaceElevated: '#F5F7F4',
+  text: '#1A2E1A',
+  textSecondary: '#5A6F5A',
+  textMuted: '#8A9E8A',
+  border: '#D4DFD4',
+  borderLight: '#E8EDE8',
+  error: '#D32F2F',
+  errorLight: '#FFEBEE',
+  success: '#2E7D32',
+  successLight: '#E8F5E9',
+  warning: '#F57C00',
+  warningLight: '#FFF3E0',
+  white: '#FFFFFF',
+  black: '#000000',
+  overlay: 'rgba(0, 0, 0, 0.5)',
+  cardShadow: 'rgba(13, 107, 63, 0.08)',
+};
+
+export default Colors;
